@@ -38,16 +38,15 @@ Cognitive/symbiotic radio networks; energy harvesting networks; wireless-powered
 (1) Reviewers of IEEE/ACM Transactions on Networking, IEEE Transactions on Mobile Computing, IEEE Transactions on Wireless Communications, and so on.
 
 ## Projects
-(P10) Zhejiang Provincial Natural Science Foundation of China, No. LZ26F010008, Research on intelligent edge computing and resource allocation for unmanned aerial vehicles-assisted Internet of Things (¥ 300,000, 1/7, 2026-2028)  
-(P9) No. RF-B2024002, Fundamental Research Funds for the Provincial Universities of Zhejiang (¥ 300,000, 2/4, 2024-2027)  
-(P8) **NSFC** No. 62372413, Research on mode construction and cooperative transmission mechanism of symbiotic radio networks (¥ 500,000, 1/4, 2024-2027)   
-(P7) **NSFC** No. 62372412, Research on resource optimization and transmission mechanism for wireless powered IoT based on information freshness (¥ 500,000, 2/3, 2024-2027)   
-(P6) No. RF-A2022005, Fundamental Research Funds for the Provincial Universities of Zhejiang (¥ 100,000, 1/4, 2023-2025)  
-(P5) Zhejiang Provincial Natural Science Foundation of China, No. LY21F020022, Research on multiband cooperative spectrum sensing in wireless powered Internet of Things (¥ 100,000, 1/7, 2021-2023)  
-(P4) Zhejiang Provincial Natural Science Foundation of China, No. LY21F020023, Research on physical layer security for energy harvesting-based Internet of Things (¥ 100,000, 2/7, 2021-2023)  
-(P3) **NSFC** No. 61902353, Research of cognitive-based spectrum sensing and energy harvesting in Internet of Things  (¥ 260,000, 1/1, 2020-2022)  
-(P2) Zhejiang Provincial Natural Science Foundation of China, No. LR20F020003, Research on efficient energy provision and data collection technologies of wireless powered sensor networks  (¥ 800,000, 3/7, 2020-2023)  
-(P1) Scientific Research Foundation of Zhejiang University of Technology (¥ 100,000, 1/1, 2018-2023)  
+(P9) Zhejiang Provincial Natural Science Foundation of China, No. LZ26F010008, Research on intelligent edge computing and resource allocation for unmanned aerial vehicles-assisted Internet of Things (¥ 300,000, 1/7, 2026-2028)  
+(P8) No. RF-B2024002, Fundamental Research Funds for the Provincial Universities of Zhejiang (¥ 300,000, 2/4, 2024-2027)  
+(P7) **NSFC** No. 62372413, Research on mode construction and cooperative transmission mechanism of symbiotic radio networks (¥ 500,000, 1/4, 2024-2027)   
+(P6) **NSFC** No. 62372412, Research on resource optimization and transmission mechanism for wireless powered IoT based on information freshness (¥ 500,000, 2/3, 2024-2027)   
+(P5) No. RF-A2022005, Fundamental Research Funds for the Provincial Universities of Zhejiang (¥ 100,000, 1/4, 2023-2025)  
+(P4) Zhejiang Provincial Natural Science Foundation of China, No. LY21F020022, Research on multiband cooperative spectrum sensing in wireless powered Internet of Things (¥ 100,000, 1/7, 2021-2023)  
+(P3) Zhejiang Provincial Natural Science Foundation of China, No. LY21F020023, Research on physical layer security for energy harvesting-based Internet of Things (¥ 100,000, 2/7, 2021-2023)  
+(P2) **NSFC** No. 61902353, Research of cognitive-based spectrum sensing and energy harvesting in Internet of Things  (¥ 260,000, 1/1, 2020-2022)  
+(P1) Zhejiang Provincial Natural Science Foundation of China, No. LR20F020003, Research on efficient energy provision and data collection technologies of wireless powered sensor networks  (¥ 800,000, 3/7, 2020-2023)   
 
 ## Publications
 
@@ -184,3 +183,10 @@ Hangfeng Lu (2025, Master student)
 Zhihao Shi (2025, Master student)  
 Haojie Zhang (2025, Master student)  
 Yuanhang He (2025, Master student)   
+Yuanze Yin (2026, Master student)   
+Junjie Wei (2026, Master student)   
+Haojie Wang (2026, Master student)  
+Jiapeng Huang (2026, Master student)  
+Shuo Fu (2026, Master student, co-advised with Prof. Chi)  
+Shicheng Zhang (2026, Master student)  
+Hongze Zhou (2026, Master student)  
