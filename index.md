@@ -1,4 +1,4 @@
-<img src="1.JPG" width="150" height="170"/>  **Kechen Zheng**, Associate Professor, Master/Doctoral Supervisor‌  
+<img src="1.JPG" width="120" height="170"/>  **Kechen Zheng**, Associate Professor, Master/Doctoral Supervisor‌  
 11/2022-till now, Secretary, Vice Director of the Institute of Computer Networks   
 07/2018-till now, [School of Computer Science and Technology](http://www.software.zjut.edu.cn/), [Zhejiang University of Technology](http://www.zjut.edu.cn/)    
 Tel: (+86) 158-0171-4656, E-mail: kechenzheng@zjut.edu.cn  
